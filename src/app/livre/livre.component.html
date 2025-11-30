@@ -1,0 +1,13 @@
+<div class="livre-container">
+  <h2>Nos Livres</h2>
+  <div class="livres-grid">
+    <div class="livre-card" *ngFor="let livre of livres">
+      <img [src]="livre.image" [alt]="livre.titre" class="livre-image" />
+      <h3>{{ livre.titre }}</h3>
+      <p><strong>Auteur:</strong> {{ livre.auteur }}</p>
+      <p><strong>Catégorie:</strong> {{ livre.categorie }}</p>
+      <p><strong>Prix:</strong> {{ livre.prix | currency:'EUR' }}</p>
+      <button class="btn-add-cart">Ajouter au panier</button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,46 @@
+.livre-container{
+  padding: 1rem;
+}
+
+.livres-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap:1rem;
+  margin-top:1rem;
+}
+
+.livre-card{
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:0.8rem;
+  text-align:center;
+  background:#fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.livre-card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.livre-image{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:6px;
+}
+
+.btn-add-cart{
+  margin-top:0.5rem;
+  padding:0.5rem 0.8rem;
+  background:#007bff;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  transition: background 0.3s;
+}
+
+.btn-add-cart:hover{
+  background:#0056b3;
+}

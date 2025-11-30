@@ -1,0 +1,44 @@
+<nav class="navbar bookstore-navbar" role="navigation" aria-label="Main Navbar">
+  <div class="logo">
+    <!-- LIEN VERS ACCUEIL -->
+    <a routerLink="/" class="logo-link" routerLinkActive="active" aria-current="page">
+      BookStore
+    </a>
+  </div>
+
+  <ul class="nav-links">
+    <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Accueil</a></li>
+
+    <!-- Liste livres -->
+    <li><a href="/livre" >Livres</a></li>
+
+    <!-- Catégories -->
+    <li><a routerLink="/categories" routerLinkActive="active">Catégories</a></li>
+
+
+
+    <!-- Panier -->
+    <li><a routerLink="/cart" routerLinkActive="active">Panier</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <!-- Search simple (si tu utilises FormsModule/ngModel, tu peux binder) -->
+    <form class="search-form" (submit)="$event.preventDefault();">
+      <input
+        type="search"
+        placeholder="Rechercher un livre, auteur, ISBN..."
+        aria-label="Rechercher"
+        name="q"
+        class="search-input"
+      />
+      <button type="submit" class="btn-search" aria-label="Rechercher">Search</button>
+    </form>
+
+    <!-- Auth -->
+    <div class="auth-links">
+      <a routerLink="/login" routerLinkActive="active">Login</a>
+      <a routerLink="/register" routerLinkActive="active" class="register-link">Register</a>
+    </div>
+  </div>
+</nav>
+

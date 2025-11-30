@@ -1,0 +1,24 @@
+.slideshow-container {
+  width: 100%;
+  height: 420px; /* بدل max-height باش الصورة تغطي كامل المساحة */
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* الصور */
+.slideshow-image {
+  position: absolute; /* باش كل الصور فوق بعضهم */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%; /* تغطي كامل الـ container */
+  object-fit: cover; /* الصورة تغطي بدون تشويه */
+  border-radius: 12px;
+
+}
+
+/* الصورة اللي تظهر */
+.slideshow-image.active {
+  opacity: 1;
+}
